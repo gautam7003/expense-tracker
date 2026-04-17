@@ -1,0 +1,3 @@
+chips Food 45
+roll Food 120
+shimla Travel 4500
